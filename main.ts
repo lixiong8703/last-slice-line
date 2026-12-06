@@ -107,6 +107,72 @@
  * has the hardest tournament record after the champion and is the most
  * credible SECOND CHOICE if a replacement champion is ever needed.
  *
+ * R3 close-call verification (independent audit, 2026-12-06; champion line
+ * NOT changed — this section only records why the two narrow verdicts
+ * below stand, so a later reader does not have to re-derive them):
+ *   - C17 loses to C15, crit 2/5, narrow — itemised:
+ *     (a) Crit 2 (wit): C17's "loneliest real estate in the kitchen" is a
+ *         strong metaphor, but "loneliest X" applied to an object is a
+ *         known construction — the reader can see the shape of the joke
+ *         coming once "I have the whole box now" lands. C15's "for one
+ *         dark second, I finally fit in" turns the detail itself into
+ *         the joke: the fridge light going out — normally the bad thing,
+ *         the moment the slice is abandoned in the dark — becomes the
+ *         one second it belongs. The twist is on the object, not
+ *         applied on top of it, and it is not guessable from the setup.
+ *     (b) Crit 5 (freshness): C17 opens "nobody fought for me", which
+ *         leans directly on the flagged nobody-wants-me angle before
+ *         the metaphor rescues it; C15 touches no flagged angle at all
+ *         (no cheese, no cold, no nobody-loves-me).
+ *     (c) Crit 4 is a wash on count (C17 has the box; C15 has the light),
+ *         so the verdict is decided at crit 2/5, not on detail.
+ *     (d) Robustness: even if C17 had advanced, it would still have had
+ *         to beat C01 in a later round, where C01 wins on crit 2 (the
+ *         custody punch is a sharper surprise than the real-estate
+ *         metaphor) and crit 4 (four concrete details — pepperoni,
+ *         crust, box flap, fridge light — against C17's one). The
+ *         champion is unchanged either way.
+ *   - C05 loses to C18, crit 2/4, narrow — itemised:
+ *     (a) Crit 2 (wit): both twist the same "saved for later" family.
+ *         C05's "later never RSVP'd" is a single-layer personification
+ *         punch — "later" treated as a guest who did not reply. C18's
+ *         "put on hold without music" is a double meaning in one phrase
+ *         (kept waiting + telephone hold), with the "without music"
+ *         kicker adding a second beat; two readings land where C05 has
+ *         one. That is the decisive crit-2 gap.
+ *     (b) Crit 4 (concrete detail): C05 carries one detail (the lid as
+ *         coffin); C18 carries two (the lid closing, the light going
+ *         off), and the light is a brief-named object, so C18 is
+ *         ahead on the detail count as well.
+ *     (c) Why it is narrow, not a rout: C05's coffin image is strong,
+ *         its "saving me for later" setup is clean, and its punch lands
+ *         in the tail; on crit 3 (voice) the two are effectively tied.
+ *         The verdict turns on the double meaning + extra detail, not
+ *         on any defect in C05.
+ *     (d) Robustness: even if C05 had advanced, it would still have had
+ *         to beat C01 in the semi-final, where C01 wins on crit 2 (the
+ *         custody punch out-surprises "later never RSVP'd") and crit 4
+ *         (four details against C05's one). The champion is unchanged
+ *         either way.
+ *   - S-3 semantic note on the champion's opening (R3, kept as-is):
+ *     "They took the pepperoni" can, read literally and in isolation,
+ *     be parsed as "the toppings were stripped off this slice" rather
+ *     than "the other slices were taken". The mainstream reading is
+ *     unaffected, for three reasons: (1) the sentence frame "They took
+ *     X, Y, even Z — and left me" is the classic inventory of a scene
+ *     emptied bare, and the escalation ends on "the box flap for a
+ *     plate" — a part of the box, not of the slice — so the list is
+ *     about the box being stripped, not the speaker being dismantled;
+ *     (2) "left me, the last slice" immediately re-anchors the speaker
+ *     as one intact slice still present and speaking, which a
+ *     stripped-topping reading cannot sustain; (3) the punch — filing
+ *     for custody of the fridge light — does not depend on how the
+ *     pepperoni line is parsed, and crit 1 (first-person "me" + "the
+ *     last slice" + box + fridge light) survives under either reading.
+ *     Rewriting the line would risk the 137-char count, the four-detail
+ *     density and the inventory rhythm for zero gain. R3 recommendation:
+ *     do not change the champion line.
+ *
  * R2 self-check notes (not a review; R3 reviews independently):
  *   - Node 22 compatibility: this file uses only `node:fs` / `node:path`,
  *     `as const`, template literals and plain functions — all erasable
